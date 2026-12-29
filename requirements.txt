@@ -1,0 +1,6 @@
+streamlit==1.69.0
+anthropic==2.25.0
+pandas==3.1.2
+altair==6.4.0
+matplotlib==3.11.2
+python-dotenv==1.2.5
